@@ -1,8 +1,31 @@
 {
+  "name": "tiktok-manager-app",
+  "version": "1.0.0",
+  "description": "A full-stack TikTok integration application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "dev:all": "concurrently \"npm run dev\" \"npm run client\""
+  },
+  "keywords": [
+    "tiktok",
+    "api",
+    "nodejs",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
   "dependencies": {
     "axios": "^1.7.9",
     "body-parser": "^1.20.3",
     "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
     "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
   }
 }
