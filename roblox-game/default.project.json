@@ -1,0 +1,27 @@
+{
+  "name": "ObstacleCourse",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "GameManager": {
+        "$path": "ServerScriptService/GameManager.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "PlayerController": {
+          "$path": "StarterPlayerScripts/PlayerController.client.lua"
+        }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "HUD": {
+        "$path": "StarterGui/HUD.client.lua"
+      }
+    }
+  }
+}
